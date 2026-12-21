@@ -168,7 +168,7 @@ wheels = [
 
 [[package]]
 name = "algoliasearch"
-version = "4.53.1"
+version = "4.56.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "aiohttp" },
@@ -178,9 +178,9 @@ dependencies = [
     { name = "requests" },
     { name = "urllib3" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/31/91/e23b1577df827cf7f54a05ff9e6b21486ce027fc5a6296b07e343b6ae45a/algoliasearch-4.53.1.tar.gz", hash = "sha256:034efe06f1044c1e9c4dc1bb4fd2b9228c93a89710421e94781ae4ae7a02ace9", size = 513090, upload-time = "2026-12-01T14:52:19.814Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/52/00/b7d243b2e00c5c0d767e9c4e14af4aa6c6bff92a364111f483a1baf33673/algoliasearch-4.56.0.tar.gz", hash = "sha256:4bc3c6d0f63f836368a7c3b06a8f53122525873e1714f1d3d16ecc8ac83eed19", size = 518605, upload-time = "2026-12-15T17:41:58.985Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/ed/4d/b37559443b29672cb2faff1efa9853ab7868ec61b7169645767a8d22ab0e/algoliasearch-4.53.1-py3-none-any.whl", hash = "sha256:387cf1b54366fcba4a738867a9c5a65827e2cb9a7f01e184da5aa3dbb03e5eef", size = 1414352, upload-time = "2026-12-01T14:52:17.901Z" },
+    { url = "https://files.pythonhosted.org/packages/b5/3a/1d91c92e1d329f6d545c016e0583414f15b0132165edb31d5f82c0cf0a4e/algoliasearch-4.56.0-py3-none-any.whl", hash = "sha256:7109ad2273307e8887c6dee729bcf8106122a761c540496f03463a23b2343286", size = 1432286, upload-time = "2026-12-15T17:41:56.946Z" },
 ]
 
 [[package]]
