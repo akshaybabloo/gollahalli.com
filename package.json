@@ -11,7 +11,7 @@
     "script:bash": "bash ./scripts/convert-webp.sh",
     "deploy": "hugo && cf deploy public",
     "dev": "cf dev",
-    "build": "cf build"
+    "build": "pnpm run static && pnpm run script:bash && pnpm run build:prod && HUGO_MINIFY_MINIFYOUTPUT=true cf build"
   },
   "repository": {
     "type": "git",
