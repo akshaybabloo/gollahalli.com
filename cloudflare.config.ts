@@ -17,7 +17,7 @@ export default defineConfig((ctx) => {
 					},
 					env: {
 						HUGO_ENV: bindings.text("production"),
-						HUGO_VERSION: bindings.text("0.161.1"),
+						HUGO_VERSION: bindings.text("0.173.2"),
 						NODE_VERSION: bindings.text("24.13.0"),
 					},
 				},
@@ -33,7 +33,7 @@ export default defineConfig((ctx) => {
 					},
 					env: {
 						HUGO_ENV: bindings.text("production"),
-						HUGO_VERSION: bindings.text("0.161.1"),
+						HUGO_VERSION: bindings.text("0.173.2"),
 						NODE_VERSION: bindings.text("24.13.0"),
 					},
 				},
@@ -49,7 +49,7 @@ export default defineConfig((ctx) => {
 					},
 					env: {
 						HUGO_ENV: bindings.text("production"),
-						HUGO_VERSION: bindings.text("0.161.1"),
+						HUGO_VERSION: bindings.text("0.173.2"),
 						NODE_VERSION: bindings.text("24.13.0"),
 					},
 				},
