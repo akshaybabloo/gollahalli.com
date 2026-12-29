@@ -9,7 +9,7 @@
     "build:prod": "pnpm --filter spark3 run build:prod",
     "script:run": "uv run python ./scripts/search_index.py",
     "script:bash": "bash ./scripts/convert-webp.sh",
-    "deploy": "hugo && cf deploy public",
+    "deploy": "pnpm run build && cf deploy --prebuilt && pnpm run script:run",
     "dev": "cf dev",
     "build": "pnpm run static && pnpm run script:bash && pnpm run build:prod && HUGO_MINIFY_MINIFYOUTPUT=true cf build"
   },
