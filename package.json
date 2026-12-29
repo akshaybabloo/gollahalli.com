@@ -8,7 +8,10 @@
     "static": "pnpm --filter spark3 run static",
     "build:prod": "pnpm --filter spark3 run build:prod",
     "script:run": "uv run python ./scripts/search_index.py",
-    "script:bash": "bash ./scripts/convert-webp.sh"
+    "script:bash": "bash ./scripts/convert-webp.sh",
+    "deploy": "pnpm run build && cf deploy --prebuilt && pnpm run script:run",
+    "dev": "cf dev",
+    "build": "pnpm run static && pnpm run script:bash && pnpm run build:prod && HUGO_MINIFY_MINIFYOUTPUT=true cf build"
   },
   "repository": {
     "type": "git",
@@ -21,7 +24,8 @@
   },
   "homepage": "https://gollahalli.com",
   "devDependencies": {
-    "wrangler": "^4.171.1"
+    "cf": "^1.4.0",
+    "typescript": "^7.1.2"
   },
-  "packageManager": "pnpm@12.11.2+sha512.25a51652a196785af5f28bda6dfe8dc582ebefa4ac1d180221ce1390231c5fb76637822ea4b6e4633ce74acdcb0a77f725af11bad38177fdeddaee818a955cb9"
+  "packageManager": "pnpm@12.31.0+sha512.90cdfee8c65ef9820815252693b0ca14d16bb15283fb5729d82b37dc33c46f69a0dc2539c0cca8a7f737a5a1e20a351d630611ce0809504f824daa7e36f4b9d0"
 }
