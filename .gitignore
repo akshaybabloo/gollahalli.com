@@ -37,3 +37,10 @@ themes/Spark2/static/css/style.*
 *.webp
 
 .env
+
+# wrangler files
+.wrangler
+.dev.vars*
+!.dev.vars.example
+!.env.example
+.cloudflare/
